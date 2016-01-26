@@ -114,4 +114,10 @@
       <p>Please see the instructions <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/assignments.html">here</a>.
       </p>
     </li>
+
+<li> <b>What types of topics are covered on a weekly quiz?</b>
+
+      <p>Any topics we cover in lecture and/or in the programming assignments from the lecture on the day of the previous quiz up to (but not including) the day of the next quiz are fair game to be covered on a weekly quiz.
+      </p>
+    </li>
 </ol> 
