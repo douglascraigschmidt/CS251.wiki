@@ -19,7 +19,6 @@
 * 9am - 11am - Ashley Peck 
 * 9am - 11am - Sidd Somayajula
 * 12:30pm - 2pm - Harrison Stall
-* 4:30pm - 5:30pm - Brittany Roth
 
 
 # Thursday
