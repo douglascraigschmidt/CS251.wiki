@@ -8,5 +8,5 @@ The following are the various due dates for the programming assignments in this 
 * Revised submission: Saturday, February 13th at 11:59pm central time
 
 [Assignment 3](https://github.com/douglascraigschmidt/CS251/tree/master/assignments/assignment3)
-* Initial submission: Tuesday, March 15th at 11:59pm central time
+* Initial submission: Thursday, March 17th at 11:59pm central time
 * Revised submission: TBD
