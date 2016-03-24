@@ -3,7 +3,6 @@
 # Monday
 
 * 12pm - 2pm - Harrison Stall
-* 1pm - 3pm - Danny McClanahan
 * 2:30pm - 5pm - Rounak Salim
 
 # Tuesday
@@ -34,4 +33,3 @@
 * 9am - 11am - Ashley Peck
 * 1pm - 3pm - Nick Lewis
 * 3pm - 5pm - Josie Zink-Duda
-* 3pm - 5pm - Danny McClanahan
