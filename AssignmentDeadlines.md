@@ -16,5 +16,5 @@ The following are the various due dates for the programming assignments in this 
 * Revised submission: TBA
 
 [Assignment 4b](https://github.com/douglascraigschmidt/CS251/tree/master/assignments/assignment4b)
-* Initial submission: Wednesday, April 20th at 11:59pm central time
+* Initial submission: Monday, April 25th at 11:59pm central time
 * Revised submission: TBA
