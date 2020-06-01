@@ -2,37 +2,30 @@ All the assignment and example source code provided at
 
 [https://github.com/douglascraigschmidt/CS251](https://github.com/douglascraigschmidt/CS251)  
 
-is designed for use with IntelliJ and Java, for parts that are purely Java; projects that use Android will require Android Studio. 
+is designed for use with CLion and C++.
 
+The latest version of CLion is available for download from <A HREF="https://www.jetbrains.com/clion/download/">here</A>. See [here](href="https://vuse-cs3251.github.io/downloads/osx-clion-installation-instructions.pdf") for OSX installation instructions and [here](https://vuse-cs3251.github.io/downloads/CLionInstallWindows-19F.pdf") for Windows installation instructions.
 
-Our very own Mike Walker has created videos on [installing](https://www.coursera.org/learn/cs251-003/lecture/ZFnCv/git-installation-tutorial) and [using](https://www.coursera.org/learn/cs251-003/lecture/mgcbj/git-usage-tutorial) Git. another video explaining how to use Git in the context of Android is available [here](http://www.cs.sfu.ca/CourseCentral/276/bfraser/videolist.html "Link: http://www.cs.sfu.ca/CourseCentral/276/bfraser/videolist.html"). A "cheat sheet" for using Git is available [here](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) and step-by-step instructions for using GitHub are available [here](https://help.github.com/articles/set-up-git "Link: https://help.github.com/articles/set-up-git"). Finally, a video explaining the basics of Git and GitHub is available [here](https://www.youtube.com/watch?v=U8GBXvdmHT4 "Link: https://www.youtube.com/watch?v=U8GBXvdmHT4").  Mike's explanations for using GitHub should be roughly the same as for using GitLab.
+You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account and have logged in you will find a screen that looks like this:
 
-IntelliJ may be downloaded from [here](https://www.jetbrains.com/idea/#chooseYourEdition).  You may select either version; this class will use only features found in the community edition.  Your status as a Vanderbilt student also entitles you to an Ultimate license as long as you are a student.  
+![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-1.png)
 
-You will be required to make a Gitlab account.  You may do so [here](https://gitlab.com/users/sign_in)(See 'New User' if you do not have an account).  Once you have created your account, ensure that you are logged in, andyou will find a screen that looks like this:
+Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-891-fall-2019" and make sure the Visibility Level is set to "private", as shown in the following screenshot:
 
-![Homepage](http://i.imgur.com/zSqfIdS.png)
+![Create project](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-2.png)
 
-Click the 'New Project' button to create your own repository for your coursework.  Please look carefully at everything that is circled in a red rectangle. 
+Once that is complete, you should click on the "Create project" button, which will taken you to your repository, as shown in the following screenshot:
 
-![New Repository](http://i.imgur.com/xPQQkN7.png)
+![new repository](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-3.png)
 
-Once that is complete, you should be taken to your repository.  Click on the 'Settings' butt on the right hand side:
+At this point, please click on the 'Settings' button on the left-hand side of the page, which should show the following screenshot:
 
-![Click on Settings](http://i.imgur.com/7cOs0vP.png)
+![Click on Settings](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-4.png)
 
-On the first Settings page, please make sure that 'Private' is selected.  (**VERY IMPORTANT**: Failure to do so will have consequences)
+On the Settings page, please make sure that Project visibility is set to 'private' is selected.  
 
-![Save changes!](http://i.imgur.com/fRJ0Lyt.png)
+Finally, please click on the 'Members' button under 'Settings' and then add my GitLab ID and the GitLab IDs for the various TAs/graders in the course as "Maintainers," as shown in the following screenshot:
 
-Don't forget to scroll down and save your changes if you made any:
+![Maintainers](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-5.png)
 
-![Save changes!](http://i.imgur.com/c9CTHx2.png)
-
-Then go to the "Groups" section on the left-hand navigation bar (circled above!):
-
-![Add permissions](http://i.imgur.com/MyTn9Se.png)
-
-Here, you will need to give the TAs access to your repository.  Do that by adding the 'cs-251-spring-2016' group with 'Master' permissions:
-
-![cs-251-spring-2016](http://i.imgur.com/2PMXL1z.png)
+If you have any questions please make sure to post them to the course discussion forum on Piazza.
