@@ -4,7 +4,7 @@ All the assignment and example source code provided at
 
 is designed for use with CLion and C++.
 
-The latest version of CLion is available for download from <A HREF="https://www.jetbrains.com/clion/download/">here</A>. See [here](href="https://vuse-cs3251.github.io/downloads/osx-clion-installation-instructions.pdf") for OSX installation instructions and [here](https://vuse-cs3251.github.io/downloads/CLionInstallWindows-19F.pdf") for Windows installation instructions.
+The latest version of CLion is available for download from [here](https://www.jetbrains.com/clion/download). See [here](https://vuse-cs3251.github.io/downloads/osx-clion-installation-instructions.pdf) for OSX installation instructions and [here](https://vuse-cs3251.github.io/downloads/CLionInstallWindows-19F.pdf) for Windows installation instructions.
 
 You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account and have logged in you will find a screen that looks like this:
 
