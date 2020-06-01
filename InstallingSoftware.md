@@ -10,7 +10,7 @@ You will be required to make a GitLab account.  You may do so [here](https://git
 
 ![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-1.png)
 
-Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-891-fall-2019" and make sure the Visibility Level is set to "private", as shown in the following screenshot:
+Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-251-summer-2020" and make sure the Visibility Level is set to "private", as shown in the following screenshot:
 
 ![Create project](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-2.png)
 
