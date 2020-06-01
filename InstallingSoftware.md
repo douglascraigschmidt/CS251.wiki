@@ -6,7 +6,9 @@ is designed for use with CLion and C++.
 
 The latest version of CLion is available for download from [here](https://www.jetbrains.com/clion/download). See [here](https://vuse-cs3251.github.io/downloads/osx-clion-installation-instructions.pdf) for OSX installation instructions and [here](https://vuse-cs3251.github.io/downloads/CLionInstallWindows-19F.pdf) for Windows installation instructions.
 
-You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account and have logged in you will find a screen that looks like this:
+You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  A good tutorial on Git appears [here](https://git-scm.com/book/en/v2).
+
+After you have created your account and have logged in you will find a screen that looks like this:
 
 ![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-1.png)
 
