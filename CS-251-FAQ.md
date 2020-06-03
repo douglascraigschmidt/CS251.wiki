@@ -74,3 +74,7 @@
     * After you've got the changes, you can push the changes up to your GitLab repository using your origin remote (points to your GitLab repository) 
 
         `git push origin master`
+
+13. **What topics are covered on the weekly quizzes?**
+
+    The weekly quizzes can cover anything/everything presented in the lectures slides/videos and/or code walkthroughs during that week, as well as anything covered in the programming assignments that have been submitted by the quiz.    
