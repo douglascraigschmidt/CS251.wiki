@@ -8,11 +8,11 @@ The latest version of CLion is available for download from [here](https://www.je
 
 You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  A good tutorial on Git appears [here](https://git-scm.com/book/en/v2).
 
-After you have created your account and have logged in you will find a screen that looks like this:
+After you have created your account and have logged in you will find a screen that looks something like this:
 
 ![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-1.png)
 
-Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-251-summer-2020" (not cs-891-fall-2019!) and make sure the Visibility Level is set to "private", as shown in the following screenshot:
+Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-251-summer-2022" (not cs-891-fall-2019!) and make sure the Visibility Level is set to "private", as shown in the following screenshot:
 
 ![Create project](http://www.dre.vanderbilt.edu/~schmidt/cs891f/Git/git-2.png)
 
