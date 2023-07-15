@@ -86,3 +86,7 @@
 15. **How can we get help on our programming assignments?*
 
     If you need help on your programming assignments please post questions to the piazza discussion forum. If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo. Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently. Without this information it's nearly impossible to provide useful feedback. Moreover, no reviews will be provided for code that is not commented and formatted properly, as per [this guidance](https://www.dre.vanderbilt.edu/~schmidt/cs251/commenting-c++.html).
+
+16. **Once I finished the project and pushed everything to GitLab, how can I make sure you can access my GitLab?**
+
+    Make sure to add the course staff as "maintainers" to your GitLab repo and then type in the URL to your GitLab repo and see what's visible there.  If you don't see your code then we can't see your code either. 
