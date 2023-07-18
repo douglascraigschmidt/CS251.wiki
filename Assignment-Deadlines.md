@@ -4,3 +4,7 @@ The following are the various due dates for the programming assignments in this 
 * Initial submission: Friday, July 14th at 11:59pm central time
 * Final submission: Wednesday, July 29th at 11:59pm central time
 
+[Assignment 2](https://github.com/douglascraigschmidt/CS251/tree/master/assignment2)
+* Initial submission: Friday, July 21st at 11:59pm central time
+* Final submission: Wednesday, August 2nd at 11:59pm central time
+
