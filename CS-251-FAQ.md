@@ -77,7 +77,7 @@
 
 13. **When are weekly quizzes held and what topics do they cover?**
 
-    Quizzes are held via Brightspace every Friday.  You have a total of 60 consecutive minutes from 8am to 8pm central time to complete each quiz.  Quizzes can cover anything/everything presented in the lectures slides/videos and/or code walkthroughs during that week, as well as anything covered in the programming assignments that have been submitted by the quiz. 
+    Quizzes are held via Brightspace every Friday.  You have a total of 60 consecutive minutes from 10am to 10pm central time to complete each quiz.  Quizzes can cover anything/everything presented in the lectures slides/videos and/or code walkthroughs during that week, as well as anything covered in the programming assignments that have been submitted by the quiz. 
 
 14. **Where should the \*.h files and \*c.pp reside in the assignment folders?**
 
